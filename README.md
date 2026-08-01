@@ -9,7 +9,7 @@ transmission charges — across 10 real ERCOT pricing nodes, including several s
 publicly announced large-load clusters (data centers, bitcoin miners) in West Texas and the
 Dallas-Fort Worth area.
 
-**Read the analysis:** [SUBSTACK_URL_HERE](SUBSTACK_URL_HERE)
+**Read the analysis:** [I Priced Grid Flexibility at 10 Texas Nodes](https://open.substack.com/pub/vishtella/p/i-priced-grid-flexibility-at-10-texas?r=k2ezh&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
 
 ## What's in this repo
 
