@@ -1,8 +1,8 @@
-# FlexValue v0 -- Headline Ranked Table (2025)
+# FlexValue v0: Headline Ranked Table (2025)
 
 Flexibility discount ($/MWh and % vs. firm load), all 10 nodes x 3 flex tiers, 2025 (most recent full year for every node).
 
-† = medium-confidence TDSP assignment (inferred by county adjacency, not directly confirmed) -- see methodology.md.
+† = medium-confidence TDSP assignment (inferred by county adjacency, not directly confirmed). See methodology.md.
 
 | Rank | Node | Type | Tier | Discount ($/MWh) | % of Firm | Firm Cost ($/MWh) | Energy Avoidance | ECRS Ancillary | 4CP Avoidance | Curtailed Hrs | TDSP | Data Window |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
