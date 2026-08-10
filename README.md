@@ -40,6 +40,14 @@ official Four Coincident Peak (4CP) calculations; and SEC 10-Q/8-K filings (used
 sanity-check output magnitudes against real-world disclosed power costs). Full citations for
 every figure are in [methodology.md](methodology.md).
 
+## Related
+
+Piece two in this series is published: [The Texas Governor Ordered a Data Center Audit. I
+Already Started One by Hand](https://vishtella.substack.com/p/the-texas-governor-ordered-a-data)
+— [GridScore](https://github.com/tptella/gridscore) scores how much public-record evidence backs
+the 21 largest ERCOT-bound data center projects, the demand side of the same market this piece
+prices the flexibility of.
+
 ## License
 
 The data outputs and charts in this repository (everything under `output/`, plus
