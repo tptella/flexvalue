@@ -1,3 +1,5 @@
+> Part of **Assay Energy** — claims about large power projects, checked against the public record. The full ledger, method, and track record live at [assayenergy/ledger](https://github.com/assayenergy/ledger).
+
 # FlexValue
 
 FlexValue measures how much cheaper electricity gets in ERCOT (the Texas grid) when a large
